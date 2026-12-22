@@ -1,0 +1,8 @@
+type: yolo11
+name: traffic_v3
+display_name: traffic_v3
+model_path: C:/Users/nathaniel/Desktop/traffic_light/database/model/v3/weights/tl_v3_416.onnx
+classes:
+  - red
+  - green
+  - yellow

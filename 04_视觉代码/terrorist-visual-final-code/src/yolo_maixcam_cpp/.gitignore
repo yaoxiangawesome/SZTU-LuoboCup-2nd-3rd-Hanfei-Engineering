@@ -1,0 +1,16 @@
+# YOLO 训练与转换产物，不要提交
+*.pt
+*.onnx
+*.cvimodel
+*.mud
+runs/
+datasets/
+__pycache__/
+*.log
+
+# MaixCDK 生成的文件
+build/
+dist/
+data/
+.config.mk
+.flash.conf.json

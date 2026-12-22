@@ -1,0 +1,29 @@
+build/
+output/
+log/
+
+# 编译产物
+*.o
+*.obj
+*.exe
+compile_commands.json
+
+# MaixCDK 打包产物
+dist/
+
+# IDE 本地配置
+.vscode/
+.idea/
+
+# 数据集、视频、模型权重等大文件不要提交
+data/
+*.mp4
+*.avi
+*.mkv
+*.mov
+*.MOV
+*.onnx
+*.engine
+
+# models/ 下的最终模型需要入库（号码牌 v5、红绿灯 v3）
+!models/**/*.onnx

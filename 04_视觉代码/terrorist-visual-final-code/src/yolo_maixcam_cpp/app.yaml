@@ -1,0 +1,19 @@
+id: yolov3
+name: YOLO MaixCAM C++
+name[zh]: YOLO 号码牌/红绿灯识别 C++
+version: 3.0.0
+icon: ""
+author: 悍匪队视觉组
+desc: Recognize plate digits and traffic light colors on MaixCAM, send 11-byte frames over UART1
+desc[zh]: 在 MaixCAM 上识别号码牌数字与红绿灯颜色，并通过 UART1 发送 11 字节帧
+# 模型不走 app 资源：启动时从 /root/model/ 读取 numdetect.mud 和 lightdetect.mud。
+# maixcdk release 默认打包工程目录下所有文件，必须排除构建产物和源码，
+# 否则 build/、dist/ 会被递归写进 zip。
+exclude:
+  - build
+  - dist
+  - main
+  - uart
+  - README.md
+  - .gitignore
+  - CMakeLists.txt
